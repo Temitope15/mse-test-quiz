@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MSE 201: Mock Exam Terminal</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container" id="quiz-view">
+        <div class="progress-bar-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        
+        <div class="header">
+            <h1>MSE 201 Mock Exam</h1>
+            <div class="progress-text" id="progress-text">Q 1 / 50</div>
+        </div>
+
+        <div class="question-text" id="question-text">Loading question...</div>
+        
+        <div class="options-grid" id="options-grid">
+            <!-- Options injected here -->
+        </div>
+
+        <div class="feedback-panel" id="feedback-panel">
+            <div class="feedback-header" id="feedback-header"></div>
+            <div class="feedback-text" id="feedback-text"></div>
+        </div>
+
+        <div class="controls">
+            <button class="btn hidden" id="next-btn" onclick="handleNext()">Next Question</button>
+        </div>
+    </div>
+
+    <div class="container hidden results-container" id="results-view">
+        <h1>Exam Completed!</h1>Linux: glibc >= 2.28, glibcxx >= 3.4.25 (e.g. Ubuntu 20. Debian 10, Fedora 36, RHEL 8)
+
+        <div class="score-circle" id="score-circle">0%</div>
+        <div class="results-message" id="results-message">Calculating your readiness...</div>
+        
+        <div style="display: flex; gap: 15px; justify-content: center; margin-bottom: 20px; flex-wrap: wrap;">
+            <button class="btn" onclick="location.reload()">
+                <i class="fas fa-redo"></i> Retake Exam
+            </button>
+            <button class="btn" style="background-color: #475569;" onclick="toggleReview()">
+                <i class="fas fa-list"></i> Review Answers
+            </button>
+            <button class="btn" style="background-color: #0ea5e9;" onclick="shareResult()">
+                <i class="fas fa-share-alt"></i> Share Score
+            </button>
+        </div>
+
+        <div class="review-list hidden" id="review-list">
+            <!-- Review items injected here -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
